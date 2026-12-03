@@ -46,13 +46,6 @@ dotnet run
 
 Open the URL displayed in the terminal after the application starts.
 
-## Project Structure
-
-- `Components/Pages/Home.razor` — hosts the Syncfusion Blazor DataGrid and the toolbar tooltip customization.
-- `Components/Layout/` — application layout and navigation menu.
-- `Data/` — weather forecast model and service used by the Fetch data page.
-- `Program.cs` — registers Blazor Server and Syncfusion Blazor services.
-
 ## Support and Feedback
 
 - For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
